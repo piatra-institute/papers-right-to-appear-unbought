@@ -1,0 +1,9 @@
+[project]
+name = "right-to-appear-unbought-sim"
+version = "0.1.0"
+description = "The Purity / Scene Machine: an agent-based survival filter for The Right to Appear Unbought"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]

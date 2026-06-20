@@ -1,0 +1,338 @@
+{
+  "params": {
+    "n": 4000,
+    "horizon_months": 120,
+    "rent": 1.0,
+    "market": 2.0,
+    "att_gain": 1.5,
+    "purity_norm": 0.7,
+    "gatekeeper": 0.012,
+    "seed": 71540,
+    "p0": 0.4,
+    "kappa_buffer": 0.16,
+    "kappa_norm": 0.22,
+    "kappa_need": 0.22
+  },
+  "baseline": {
+    "n": 4000,
+    "horizon_months": 120,
+    "survival_working": 0.12593703148425786,
+    "survival_middle": 0.18529632408102026,
+    "survival_privileged": 0.6286571642910728,
+    "class_gradient_priv_over_work": 4.991837245025542,
+    "class_survival_gap": 0.5027201328068149,
+    "purity_entrants": 0.41500740296877575,
+    "purity_survivors": 0.4973585217287876,
+    "survivorship_purity_inflation": 0.08235111876001183,
+    "corr_purity_talent": -0.02567671126768312,
+    "corr_purity_scene": 0.00394711939917944,
+    "corr_purity_wealth": 0.5767141291801002,
+    "luxury_purity_index": 0.33510218181729085,
+    "corr_attention_cultural_value": 0.3030919161168675,
+    "frac_scene_central_but_invisible": 0.074,
+    "invisible_steward_dropout_rate": 0.7871621621621622,
+    "scene_value_lost_fraction": 0.6892399065874864,
+    "overall_survival": 0.31325
+  },
+  "purity_as_filter": {
+    "norm_sweep": [
+      {
+        "purity_norm": 0.0,
+        "class_gradient": 2.116908139720268,
+        "class_survival_gap": 0.5082183214469285,
+        "survivor_purity": 0.28748369031376814,
+        "entrant_purity": 0.27968211725948877
+      },
+      {
+        "purity_norm": 0.05,
+        "class_gradient": 2.2349484296933184,
+        "class_survival_gap": 0.5119388917694192,
+        "survivor_purity": 0.30074584309194935,
+        "entrant_purity": 0.28876439031698076
+      },
+      {
+        "purity_norm": 0.1,
+        "class_gradient": 2.357056329950751,
+        "class_survival_gap": 0.5096590864357768,
+        "survivor_purity": 0.3156379850613434,
+        "entrant_purity": 0.2979541474460626
+      },
+      {
+        "purity_norm": 0.15000000000000002,
+        "class_gradient": 2.3572274224873135,
+        "class_survival_gap": 0.4751313390566532,
+        "survivor_purity": 0.32888903995114516,
+        "entrant_purity": 0.3072431686842456
+      },
+      {
+        "purity_norm": 0.2,
+        "class_gradient": 2.426875175169631,
+        "class_survival_gap": 0.4781208420545916,
+        "survivor_purity": 0.3419423859262369,
+        "entrant_purity": 0.31661898245217834
+      },
+      {
+        "purity_norm": 0.25,
+        "class_gradient": 2.65097713822395,
+        "class_survival_gap": 0.4900951624712775,
+        "survivor_purity": 0.35588819541810235,
+        "entrant_purity": 0.3260866005915595
+      },
+      {
+        "purity_norm": 0.30000000000000004,
+        "class_gradient": 2.6969819377921405,
+        "class_survival_gap": 0.4795818519847353,
+        "survivor_purity": 0.3681214574183678,
+        "entrant_purity": 0.33566247966440416
+      },
+      {
+        "purity_norm": 0.35000000000000003,
+        "class_gradient": 2.8660537915543975,
+        "class_survival_gap": 0.47280823204301825,
+        "survivor_purity": 0.382795081269157,
+        "entrant_purity": 0.3453298216769226
+      },
+      {
+        "purity_norm": 0.4,
+        "class_gradient": 3.0243491472237145,
+        "class_survival_gap": 0.48104848550968327,
+        "survivor_purity": 0.39623209970874873,
+        "entrant_purity": 0.35506746141746315
+      },
+      {
+        "purity_norm": 0.45,
+        "class_gradient": 3.341921246735041,
+        "class_survival_gap": 0.481024304052025,
+        "survivor_purity": 0.4122172816876299,
+        "entrant_purity": 0.3648735168889641
+      },
+      {
+        "purity_norm": 0.5,
+        "class_gradient": 3.4718333429511223,
+        "class_survival_gap": 0.48176661856618574,
+        "survivor_purity": 0.43213927122750995,
+        "entrant_purity": 0.3747585896932064
+      },
+      {
+        "purity_norm": 0.55,
+        "class_gradient": 3.340966010733453,
+        "class_survival_gap": 0.4562602419720373,
+        "survivor_purity": 0.43771973397278574,
+        "entrant_purity": 0.3847197175504785
+      },
+      {
+        "purity_norm": 0.6000000000000001,
+        "class_gradient": 3.5729262894235956,
+        "class_survival_gap": 0.46675274515780363,
+        "survivor_purity": 0.4530255684688708,
+        "entrant_purity": 0.3947486628287289
+      },
+      {
+        "purity_norm": 0.65,
+        "class_gradient": 4.007812049166138,
+        "class_survival_gap": 0.4689841875761295,
+        "survivor_purity": 0.472449626274388,
+        "entrant_purity": 0.4048476351448528
+      },
+      {
+        "purity_norm": 0.7000000000000001,
+        "class_gradient": 4.123090772693173,
+        "class_survival_gap": 0.46822950115339923,
+        "survivor_purity": 0.481821923179712,
+        "entrant_purity": 0.41500740296877575
+      },
+      {
+        "purity_norm": 0.75,
+        "class_gradient": 4.997294484911551,
+        "class_survival_gap": 0.4644532572423466,
+        "survivor_purity": 0.509448224672812,
+        "entrant_purity": 0.42522711994194357
+      },
+      {
+        "purity_norm": 0.8,
+        "class_gradient": 5.9051900379675075,
+        "class_survival_gap": 0.48169407419321103,
+        "survivor_purity": 0.5324180492440865,
+        "entrant_purity": 0.43549753666197005
+      },
+      {
+        "purity_norm": 0.8500000000000001,
+        "class_gradient": 6.019779754098829,
+        "class_survival_gap": 0.49294688739651177,
+        "survivor_purity": 0.5376701745218135,
+        "entrant_purity": 0.44579064842601485
+      },
+      {
+        "purity_norm": 0.9,
+        "class_gradient": 6.857314328582144,
+        "class_survival_gap": 0.5049408903950126,
+        "survivor_purity": 0.5588245339707694,
+        "entrant_purity": 0.4561216354519114
+      },
+      {
+        "purity_norm": 0.9500000000000001,
+        "class_gradient": 6.338084521130282,
+        "class_survival_gap": 0.46818282531652405,
+        "survivor_purity": 0.5733093914748771,
+        "entrant_purity": 0.4664992735225859
+      },
+      {
+        "purity_norm": 1.0,
+        "class_gradient": 6.850589920207325,
+        "class_survival_gap": 0.48243245219100883,
+        "survivor_purity": 0.5871188743755681,
+        "entrant_purity": 0.4768674466329046
+      }
+    ],
+    "rent_sweep": [
+      {
+        "rent": 0.6,
+        "class_gradient": 2.312165827716471,
+        "working_survival": 0.2946026986506747
+      },
+      {
+        "rent": 0.65,
+        "class_gradient": 2.490438323866681,
+        "working_survival": 0.2623688155922039
+      },
+      {
+        "rent": 0.7,
+        "class_gradient": 2.6135800005047134,
+        "working_survival": 0.24512743628185907
+      },
+      {
+        "rent": 0.75,
+        "class_gradient": 2.760030772024216,
+        "working_survival": 0.2353823088455772
+      },
+      {
+        "rent": 0.8,
+        "class_gradient": 3.235758939734934,
+        "working_survival": 0.20239880059970014
+      },
+      {
+        "rent": 0.85,
+        "class_gradient": 3.4299905621566684,
+        "working_survival": 0.18590704647676162
+      },
+      {
+        "rent": 0.9,
+        "class_gradient": 3.801055645077188,
+        "working_survival": 0.1671664167916042
+      },
+      {
+        "rent": 0.95,
+        "class_gradient": 4.104526131532883,
+        "working_survival": 0.15517241379310345
+      },
+      {
+        "rent": 1.0,
+        "class_gradient": 4.257159527977231,
+        "working_survival": 0.14167916041979012
+      },
+      {
+        "rent": 1.05,
+        "class_gradient": 4.6627131643246,
+        "working_survival": 0.13418290854572715
+      },
+      {
+        "rent": 1.1,
+        "class_gradient": 5.532718894009217,
+        "working_survival": 0.10494752623688156
+      },
+      {
+        "rent": 1.15,
+        "class_gradient": 6.1712928232058015,
+        "working_survival": 0.0944527736131934
+      },
+      {
+        "rent": 1.2000000000000002,
+        "class_gradient": 6.560473451696257,
+        "working_survival": 0.08095952023988005
+      },
+      {
+        "rent": 1.25,
+        "class_gradient": 8.039734652764317,
+        "working_survival": 0.06671664167916042
+      },
+      {
+        "rent": 1.3,
+        "class_gradient": 8.568923480870218,
+        "working_survival": 0.05997001499250375
+      },
+      {
+        "rent": 1.35,
+        "class_gradient": 8.288264373785754,
+        "working_survival": 0.05847076461769116
+      },
+      {
+        "rent": 1.4,
+        "class_gradient": 10.163869092273067,
+        "working_survival": 0.047976011994003
+      },
+      {
+        "rent": 1.4500000000000002,
+        "class_gradient": 11.720324311847193,
+        "working_survival": 0.038980509745127435
+      },
+      {
+        "rent": 1.5,
+        "class_gradient": 12.00900225056264,
+        "working_survival": 0.03673163418290855
+      },
+      {
+        "rent": 1.55,
+        "class_gradient": 12.653930149203967,
+        "working_survival": 0.03373313343328336
+      },
+      {
+        "rent": 1.6,
+        "class_gradient": 17.2710113012124,
+        "working_survival": 0.023238380809595203
+      }
+    ],
+    "gradient_at_zero_norm": 2.116908139720268,
+    "gradient_at_full_norm": 6.850589920207325,
+    "gradient_amplification": 3.2361299915038235
+  },
+  "policy": {
+    "outcomes": {
+      "baseline": {
+        "class_survival_gap": 0.5027201328068149,
+        "working_survival": 0.12593703148425786,
+        "privileged_survival": 0.6286571642910728,
+        "scene_value_kept": 0.3107600934125135,
+        "overall_survival": 0.31325
+      },
+      "public_funding": {
+        "class_survival_gap": 0.3228376434438445,
+        "working_survival": 0.34257871064467765,
+        "privileged_survival": 0.6654163540885222,
+        "scene_value_kept": 0.48578745885410596,
+        "overall_survival": 0.48525
+      },
+      "minimum_fee": {
+        "class_survival_gap": 0.34456102781317516,
+        "working_survival": 0.29985007496251875,
+        "privileged_survival": 0.6444111027756939,
+        "scene_value_kept": 0.4284197102352908,
+        "overall_survival": 0.4295
+      },
+      "housing_support": {
+        "class_survival_gap": 0.4292405560160654,
+        "working_survival": 0.17766116941529236,
+        "privileged_survival": 0.6069017254313578,
+        "scene_value_kept": 0.3195882796761825,
+        "overall_survival": 0.3225
+      }
+    },
+    "gap_reduction_vs_baseline": {
+      "public_funding": 0.1798824893629704,
+      "minimum_fee": 0.15815910499363978,
+      "housing_support": 0.07347957679074951
+    },
+    "best_lever_for_class_gap": "public_funding",
+    "baseline_gap": 0.5027201328068149,
+    "baseline_scene_kept": 0.3107600934125135
+  }
+}
