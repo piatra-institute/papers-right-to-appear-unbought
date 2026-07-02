@@ -21,3 +21,14 @@ Verification:
   - claims: 19 prose decimals, 0 without a matching results.json value.
   - build: 10 pages, 0 missing-character warnings.
   - check => PASS
+
+---
+
+## 2026-07-02 — reform pass (integrity fix + de-template)
+
+Corpus reform. Two genuine defects, one an integrity issue.
+
+- paper/PAPER.md §4: corrected the misleading "That figure was not put in." The direction of the 4.99 survival gradient IS built in (wealth buys the buffer and recurring subsidy that outlast a shortfall); presenting the sign as a discovery was dishonest. Rewrote to state plainly that the direction is built in, and that what is not built in is the magnitude or any talent/sincerity difference (talent and scene value are drawn independently of wealth), so the gradient is a pure economic filter with no merit difference between classes.
+- paper/PAPER.md §4: reframed the "the tell is direct. Purity correlates with wealth at 0.58" line, which presented a by-design consequence as a discovered tell. Now states the 0.58 is the strength the choice rule builds in (purity is cheaper for the buffered) and the -0.03 talent link is the correlation the field's story predicts and the model does not contain.
+- paper/PAPER.md §8: retitled "What the Model Does Not Say" -> "Who Can Afford to Be Pure" (right-to-appear was on the templated-closer census list), taking the title from the section's own substantive closing question; content unchanged.
+- Verify: voice 0 errors; refs 20/20, 0 missing/0 unused; claims 19/0 unmatched; check => PASS; synced.
