@@ -131,7 +131,11 @@ def _run_field(pop: dict, norm: float = PURITY_NORM, rent: float = RENT,
     p_excluded = 1.0 - np.exp(-hazard * horizon)
     excluded = pop["rng"].random(len(p)) < p_excluded
     survive = econ_survive & (~excluded)
+    # expected survival probability per agent (the exclusion draw integrated
+    # out): removes the Monte Carlo noise of the gatekeeper lottery
+    p_survive = econ_survive * (1.0 - p_excluded)
     return {"p": p, "survive": survive, "econ_survive": econ_survive,
+            "p_survive": p_survive,
             "excluded": excluded, "months_survivable": months_survivable}
 
 
@@ -182,7 +186,20 @@ def baseline() -> dict:
     lost_scene = float((pop["scene"] + pop["archival"])[~surv].sum())
     scene_value_lost_frac = lost_scene / total_scene
 
+    ps = res["p_survive"]
+    e_work = float(ps[ter == 0].mean())
+    e_priv = float(ps[ter == 2].mean())
+    e_scene_lost = float(((pop["scene"] + pop["archival"]) * (1 - ps)).sum()) / total_scene
+    e_p_surv = float((res["p"] * ps).sum() / ps.sum())
+    e_inv_drop = float((1 - ps)[scene_invisible].mean())
     return {
+        "survival_working_expected": e_work,
+        "survival_privileged_expected": e_priv,
+        "class_gradient_expected": e_priv / e_work,
+        "class_survival_gap_expected": e_priv - e_work,
+        "purity_survivors_expected": e_p_surv,
+        "scene_value_lost_fraction_expected": e_scene_lost,
+        "invisible_steward_dropout_rate_expected": e_inv_drop,
         "n": N, "horizon_months": T,
         "survival_working": s_work, "survival_middle": s_mid,
         "survival_privileged": s_priv,
@@ -223,6 +240,10 @@ def purity_as_filter() -> dict:
             "class_survival_gap": float(sp - sw),
             "survivor_purity": float(res["p"][surv].mean()) if surv.any() else None,
             "entrant_purity": float(res["p"].mean()),
+            "class_gradient_expected": float(res["p_survive"][ter == 2].mean()
+                                             / res["p_survive"][ter == 0].mean()),
+            "survivor_purity_expected": float((res["p"] * res["p_survive"]).sum()
+                                              / res["p_survive"].sum()),
         })
     rents = np.linspace(0.6, 1.6, 21)
     rent_sweep = []
@@ -239,7 +260,15 @@ def purity_as_filter() -> dict:
     # the gradient at no-norm vs full-norm
     g_lo = norm_sweep[0]["class_gradient"]
     g_hi = norm_sweep[-1]["class_gradient"]
+    ge_lo = norm_sweep[0]["class_gradient_expected"]
+    ge_hi = norm_sweep[-1]["class_gradient_expected"]
     return {
+        "gradient_at_zero_norm_expected": ge_lo,
+        "gradient_at_full_norm_expected": ge_hi,
+        "gradient_amplification_expected": ge_hi / ge_lo,
+        "gradient_expected_monotone_in_norm": bool(all(
+            norm_sweep[i + 1]["class_gradient_expected"] >= norm_sweep[i]["class_gradient_expected"] - 1e-12
+            for i in range(len(norm_sweep) - 1))),
         "norm_sweep": norm_sweep,
         "rent_sweep": rent_sweep,
         "gradient_at_zero_norm": g_lo,
@@ -261,7 +290,13 @@ def _policy_outcome(pop: dict, **kw) -> dict:
     sp = float(surv[ter == 2].mean())
     total_scene = float((pop["scene"] + pop["archival"]).sum())
     kept_scene = float((pop["scene"] + pop["archival"])[surv].sum()) / total_scene
-    return {"class_survival_gap": sp - sw, "working_survival": sw,
+    ps = res["p_survive"]
+    esw = float(ps[ter == 0].mean())
+    esp = float(ps[ter == 2].mean())
+    ekept = float(((pop["scene"] + pop["archival"]) * ps).sum()) / total_scene
+    return {"class_survival_gap_expected": esp - esw, "working_survival_expected": esw,
+            "scene_value_kept_expected": ekept,
+            "class_survival_gap": sp - sw, "working_survival": sw,
             "privileged_survival": sp, "scene_value_kept": kept_scene,
             "overall_survival": float(surv.mean())}
 

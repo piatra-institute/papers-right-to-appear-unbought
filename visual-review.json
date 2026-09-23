@@ -1,0 +1,17 @@
+{
+  "pdf_sha256": "d52fccd0850896a7c4df5ef712eec15e9df73dd25a68a581afc6894e55f4c92c",
+  "page_count": 9,
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "all_pages_inspected": true,
+  "notes": "All 9 pages inspected after the prose revision; figure titles replaced with descriptive ones, the policy figure's title (which contradicted the results) corrected and its legend moved off the bars, and figures redrawn from expected values. Metadata-only rebuild: the web blurb in metadata.yaml, a hashed build input, changed, so the PDF was re-rendered (65ec4af776c1 to d52fccd08508); the rendered text is byte-for-byte identical and no page was re-inspected."
+}

@@ -2,6 +2,18 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-09-23 — prose revision
+
+Prose rewritten against the house standards. Headings: 1. Introduction; 2. Background; 3. Model; 4. Results (4.1 Class gradient and survivorship purity; 4.2 The purity norm as a class filter; 4.3 Loss of scene value; 4.4 Policy comparison); 5. Limitations; 6. Conclusion; Reproducibility (new). Tics: "rather than" 5 -> 0, "not X but Y" 5 -> 0, "this paper" 3 -> 0, "exactly/precisely" 4 -> 0, "merely/simply" 4 -> 0. The "set uploaded to 129 views" anecdote from the origin material removed.
+
+Corrections found during the pass:
+  - The gatekeeper exclusion is a single Bernoulli draw per artist, and the headline class ratio 4.99 was one realization of it: the norm sweep, which draws the lottery again at the same norm 0.7, gave 4.12. Survival is now also computed in expectation (economic survival times the probability of escaping exclusion). New fields baseline.*_expected, purity_as_filter.*_expected and policy.outcomes.*.*_expected; seeded-draw fields kept. Text values: survival top/bottom third 0.63/0.13 -> 0.61/0.14; class ratio 4.99 -> 4.4 (4.44; the 4.99 draw is reported in Limitations); survivor purity 0.50 -> 0.49; norm amplification 3.2 -> 3.3 (2.12 -> 6.91; the expected sweep is monotone, the sampled one was not); policy: bottom-third survival with income floor 0.34 -> 0.35, gap 0.50 -> 0.48 baseline and 0.32 -> 0.33 with floor, scene value kept 0.49 -> 0.50, one-off buffer gap 0.43 -> 0.42. Scene value lost (69 percent) and steward dropout (0.79) unchanged in expectation.
+  - Luxury purity index 0.335 was written as 0.33; now 0.34.
+  - The policy figure was titled "Buffer support closes the class gap; a fee alone does less", the reverse of the results (the one-off buffer grant is the weakest lever); retitled descriptively and relabelled.
+  - The invisibility figure caption referred to a "left" panel of a single-panel figure; fixed.
+New invariants in run_all.py: expected_gradient_monotone_in_norm, funding_best_lever_in_expectation, funding_keeps_most_scene_value, survivors_purer_than_entrants_all_norms (all pass).
+Grid audit: no threshold or optimum is read off a grid; the norm sweep endpoints are exact evaluations.
+
 ## 2026-06-20 — Initial implementation from seed chat
 Scope: full paper built from `chats/chat.md` (a deep-research dump on luxury vs subcultural non-commerciality) through the PIATRA pipeline.
 Decision: ships an AGENT-BASED survival/selection model (the seed's "Purity / Scene Machine"), deliberately NOT another identification-equivalence paper (politics-as-flavoring already is one) and not a dynamical-system valuation or a genealogy, to keep the corpus from sounding like one instrument.

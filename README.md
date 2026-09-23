@@ -1,6 +1,8 @@
-# right-to-appear-unbought
+# The Right to Appear Unbought
 
-In creative fields, low pay and anti-commercial rhetoric read as devotion, but the same surface is produced by freedom from commerce, refusal, exclusion, dependence concealed as devotion, or hobbyism, which are identical at the individual level. So the field, not the artist, is the unit, and it is modelled as a survival filter: an agent-based "Purity / Scene Machine" of 4,000 artists whose talent and scene-value propensity are drawn independently of parental wealth. The model reproduces the empirical ~4-7x class gradient as output from an economic filter alone (4.99x), shows that observed "luxury purity" is a survivorship artifact (the poor-devoted drop out, so the field looks purer than its entrants), shows a purity norm acting as a class filter (the gradient amplifies ~3x as the norm strengthens), and shows the field losing ~69% of its scene value to dropout while attention stays a weak proxy for cultural value. A recurring public income floor preserves both class diversity and scene value better than a one-off buffer, because a stock depletes against a standing shortfall while the wealthy's hidden subsidy is a flow. The model never claims any individual is insincere: the question is not who is pure but who can afford to be. Ships a runnable simulation whose output carries every modelled number.
+Conspicuous Non-Commerciality as a Class Filter in Creative Fields.
+
+In creative fields, low pay and anti-commercial rhetoric are read as evidence of devotion, yet the same observation (negligible art income and a stated indifference to money) arises from at least five situations: freedom from commerce, refusal of commerce, exclusion from commerce, dependence presented as devotion, and hobbyist indifference. Because these are indistinguishable individually, we model the field as a filter. In an agent-based model of 4,000 artists, parental wealth supplies a financial buffer and a recurring hidden subsidy, while talent and the propensity to produce scene value are drawn independently of wealth. Purity forgoes commercial income, and gatekeepers exclude the visibly commercial. Over ten years, expected survival is 0.61 for artists from the top wealth third and 0.14 for the bottom third, a ratio of 4.4, produced by the economic filter alone. Mean purity rises from 0.42 among entrants to 0.49 among survivors, so observed purity is partly a survivorship artifact; purity correlates with wealth at 0.58 and with talent at $-0.03$. Raising the field's purity norm from zero to its maximum increases the class survival ratio from 2.1 to 6.9. The field loses 69 percent of its scene and archival value to dropout, and platform attention correlates with cultural value at only 0.30. A recurring public income floor narrows the class survival gap from 0.48 to 0.33 and raises retained scene value from 0.31 to 0.50, more than a minimum fee or a one-off 18-month buffer grant. The model makes no claim about individual sincerity; wealth changes the cost of purity and who remains.
 
 ## Build
 
@@ -8,8 +10,6 @@ In creative fields, low pay and anti-commercial rhetoric read as devotion, but t
 uv run build.py          # -> paper/PAPER.pdf  (vendored canonical recipe)
 ```
 
-Requires `pandoc` and `xelatex` on PATH. From the workspace you can also run
-`papers build right-to-appear-unbought`.
+Requires `pandoc` and `xelatex` on PATH. From the workspace you can also run `papers build right-to-appear-unbought`.
 
-Part of [piatra-papers](https://github.com/piatra-institute). See the workspace
-docs for the research and writing pipelines.
+Part of [piatra-papers](https://github.com/piatra-institute). See the workspace docs for the research and writing pipelines.

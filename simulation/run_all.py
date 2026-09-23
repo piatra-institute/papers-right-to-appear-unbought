@@ -47,6 +47,23 @@ def main() -> None:
     for k, v in p["gap_reduction_vs_baseline"].items():
         print(f"  {k:16s}: {v:+.3f}")
     print(f"  best lever             : {p['best_lever_for_class_gap']}")
+    po = p["outcomes"]
+    red_e = {k: po["baseline"]["class_survival_gap_expected"] - po[k]["class_survival_gap_expected"]
+             for k in ("public_funding", "minimum_fee", "housing_support")}
+    print(f"  expected gradient      : {b['class_gradient_expected']:.2f}x (single draw {b['class_gradient_priv_over_work']:.2f}x)")
+    print(f"  expected amplification : {f['gradient_amplification_expected']:.2f}x")
+    checks = {
+        "expected_gradient_monotone_in_norm": f["gradient_expected_monotone_in_norm"],
+        "funding_best_lever_in_expectation": max(red_e, key=red_e.get) == "public_funding",
+        "funding_keeps_most_scene_value": max(
+            ("public_funding", "minimum_fee", "housing_support"),
+            key=lambda k: po[k]["scene_value_kept_expected"]) == "public_funding",
+        "survivors_purer_than_entrants_all_norms": all(
+            r["survivor_purity_expected"] > r["entrant_purity"] for r in f["norm_sweep"]),
+    }
+    for k, v in checks.items():
+        print(f"  check {k:<40}: {'PASS' if v else 'FAIL'}")
+    assert all(checks.values()), checks
 
 
 if __name__ == "__main__":
