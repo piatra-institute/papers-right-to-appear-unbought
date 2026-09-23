@@ -1,0 +1,192 @@
+[
+ {
+  "id": "abbing2002",
+  "families": [
+   "Abbing"
+  ],
+  "authors_text": "Abbing, H.",
+  "year": "2002",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "banks2010",
+  "families": [
+   "Banks"
+  ],
+  "authors_text": "Banks, M.",
+  "year": "2010",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "bourdieu1983",
+  "families": [
+   "Bourdieu"
+  ],
+  "authors_text": "Bourdieu, P.",
+  "year": "1983",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "brook2023",
+  "families": [
+   "Brook",
+   "Miles",
+   "O'Brien",
+   "Taylor"
+  ],
+  "authors_text": "Brook, O., Miles, A., O'Brien, D., and Taylor, M.",
+  "year": "2023",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "brook2018",
+  "families": [
+   "Brook",
+   "O'Brien",
+   "Taylor"
+  ],
+  "authors_text": "Brook, O., O'Brien, D., and Taylor, M.",
+  "year": "2018",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "brook2020",
+  "families": [
+   "Brook",
+   "O'Brien",
+   "Taylor"
+  ],
+  "authors_text": "Brook, O., O'Brien, D., and Taylor, M.",
+  "year": "2020",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "dacs2024",
+  "families": [
+   "Design and Artists Copyright Society."
+  ],
+  "authors_text": "Design and Artists Copyright Society.",
+  "year": "2024",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "duffy2017",
+  "families": [
+   "Duffy"
+  ],
+  "authors_text": "Duffy, B. E.",
+  "year": "2017",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "friedman2019",
+  "families": [
+   "Friedman",
+   "Laurison"
+  ],
+  "authors_text": "Friedman, S., and Laurison, D.",
+  "year": "2019",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "hebdige1979",
+  "families": [
+   "Hebdige"
+  ],
+  "authors_text": "Hebdige, D.",
+  "year": "1979",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "hesmondhalgh2011",
+  "families": [
+   "Hesmondhalgh",
+   "Baker"
+  ],
+  "authors_text": "Hesmondhalgh, D., and Baker, S.",
+  "year": "2011",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "mcrobbie2016",
+  "families": [
+   "McRobbie"
+  ],
+  "authors_text": "McRobbie, A.",
+  "year": "2016",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "menger2006",
+  "families": [
+   "Menger"
+  ],
+  "authors_text": "Menger, P.-M.",
+  "year": "2006",
+  "status": "VERIFIED-CROSSREF"
+ },
+ {
+  "id": "musiciansunion2023",
+  "families": [
+   "Musicians' Union and Help Musicians."
+  ],
+  "authors_text": "Musicians' Union and Help Musicians.",
+  "year": "2023",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "neff2012",
+  "families": [
+   "Neff"
+  ],
+  "authors_text": "Neff, G.",
+  "year": "2012",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "nieborg2018",
+  "families": [
+   "Nieborg",
+   "Poell"
+  ],
+  "authors_text": "Nieborg, D. B., and Poell, T.",
+  "year": "2018",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "suttontrust2025",
+  "families": [
+   "Sutton Trust."
+  ],
+  "authors_text": "Sutton Trust.",
+  "year": "2025",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "terranova2000",
+  "families": [
+   "Terranova"
+  ],
+  "authors_text": "Terranova, T.",
+  "year": "2000",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "thornton1995",
+  "families": [
+   "Thornton"
+  ],
+  "authors_text": "Thornton, S.",
+  "year": "1995",
+  "status": "UNVERIFIED"
+ },
+ {
+  "id": "veblen1899",
+  "families": [
+   "Veblen"
+  ],
+  "authors_text": "Veblen, T.",
+  "year": "1899",
+  "status": "UNVERIFIED"
+ }
+]

@@ -20,9 +20,9 @@ Commentary on the question usually turns to anecdote, condemning the artist with
 
 ## 2. Background
 
-Bourdieu described restricted cultural production as an inverted economy in which the disavowal of economic interest is itself a strategy, because the field converts visible disinterest into symbolic capital; the field need not require anyone to feign indifference, since it selects and rewards dispositions that already appear autonomous from calculation (Bourdieu, 1983). Abbing identified the resulting paradox: art is treated as a gift, sacred and selflessly motivated, while operating in a market, and this denial of economic rationality both attracts a permanent oversupply of labour and makes the resulting low pay appear culturally appropriate (Abbing, 2002). Veblen supplied the signalling mechanism: conspicuous leisure communicates status because only some people can afford visible exemption from necessity (Veblen, 1899). Conspicuous non-commerciality is its analogue in creative fields. Visible exemption from the need to monetize is a costly signal, and its cost differs across people.
+Bourdieu described restricted cultural production as an inverted economy in which the disavowal of economic interest is itself a strategy, because the field converts visible disinterest into symbolic capital; the field need not require anyone to feign indifference, since it selects and rewards dispositions that already appear autonomous from calculation [@bourdieu1983]. Abbing identified the resulting paradox: art is treated as a gift, sacred and selflessly motivated, while operating in a market, and this denial of economic rationality both attracts a permanent oversupply of labour and makes the resulting low pay appear culturally appropriate [@abbing2002]. Veblen supplied the signalling mechanism: conspicuous leisure communicates status because only some people can afford visible exemption from necessity [@veblen1899]. Conspicuous non-commerciality is its analogue in creative fields. Visible exemption from the need to monetize is a costly signal, and its cost differs across people.
 
-Low earnings are the norm in the arts. The UK Musicians' Census reported average music income of about £20,700, with a large minority below £14,000 and a majority relying on income from outside music (Musicians' Union and Help Musicians, 2023), and visual artists report lower medians (Design and Artists Copyright Society, 2024). Entry is sharply graded by class. People from the highest professional origins enter core creative work at roughly four times the rate of those from working-class origins, an advantage that education narrows without removing (Brook, Miles, O'Brien and Taylor, 2023), and the broader class ceiling in elite and cultural occupations is well documented (Friedman and Laurison, 2019; Brook, O'Brien and Taylor, 2020). The hidden subsidies that make low-paid careers survivable are common: unpaid work is nearly universal in cultural labour and is experienced as exploitation by those who cannot afford it and as investment by those who can (Brook, O'Brien and Taylor, 2018), and unpaid internships, disproportionately taken by those with parental support, control access to nominally open fields (Sutton Trust, 2025). Research on creative labour has described the surrounding institutions: artistic labour markets that transfer risk to individuals (Menger, 2006), autonomy granted and then captured by firms (Banks, 2010; Hesmondhalgh and Baker, 2011), aspirational and venture labour that converts hope into unpaid value (Duffy, 2017; Neff, 2012), free labour harvested by digital platforms (Terranova, 2000), the datafied curation imposed by platformization (Nieborg and Poell, 2018), and the subcultural capital through which underground scenes enforce their own exclusions (Thornton, 1995; Hebdige, 1979; McRobbie, 2016). These components have not previously been combined into a single filter and run forward to examine what a purity norm does to a population over time.
+Low earnings are the norm in the arts. The UK Musicians' Census reported average music income of about £20,700, with a large minority below £14,000 and a majority relying on income from outside music [@musiciansunion2023], and visual artists report lower medians [@dacs2024]. Entry is sharply graded by class. People from the highest professional origins enter core creative work at roughly four times the rate of those from working-class origins, an advantage that education narrows without removing [@brook2023], and the broader class ceiling in elite and cultural occupations is well documented [@friedman2019; @brook2020]. The hidden subsidies that make low-paid careers survivable are common: unpaid work is nearly universal in cultural labour and is experienced as exploitation by those who cannot afford it and as investment by those who can [@brook2018], and unpaid internships, disproportionately taken by those with parental support, control access to nominally open fields [@suttontrust2025]. Research on creative labour has described the surrounding institutions: artistic labour markets that transfer risk to individuals [@menger2006], autonomy granted and then captured by firms [@banks2010; @hesmondhalgh2011], aspirational and venture labour that converts hope into unpaid value [@duffy2017; @neff2012], free labour harvested by digital platforms [@terranova2000], the datafied curation imposed by platformization [@nieborg2018], and the subcultural capital through which underground scenes enforce their own exclusions [@thornton1995; @hebdige1979; @mcrobbie2016]. These components have not previously been combined into a single filter and run forward to examine what a purity norm does to a population over time.
 
 ## 3. Model
 
@@ -48,7 +48,7 @@ If purity filters on wealth, a stronger field preference for purity should incre
 
 ![Left: expected ratio of top-third to bottom-third survival against the field's purity norm, rising from 2.1 to 6.9. Right: mean purity posture of entrants and of expected survivors; survivors are purer than entrants at every norm level, and the difference grows with the norm.](../simulation/output/figures/filter.png){width=100%}
 
-The model therefore predicts stronger class exclusion in fields with stronger purity norms, a prediction that cross-field empirical work can test and that comparative class-ceiling research already suggests (Friedman and Laurison, 2019). It also bears on the observation that underground scenes are themselves elitist. Subcultural capital is another currency that artists without a buffer cannot always accumulate (Thornton, 1995), and a scene's purity norm filters members by who can afford obscurity, as a prestige field's norm filters by who can afford to refuse a deal.
+The model therefore predicts stronger class exclusion in fields with stronger purity norms, a prediction that cross-field empirical work can test and that comparative class-ceiling research already suggests [@friedman2019]. It also bears on the observation that underground scenes are themselves elitist. Subcultural capital is another currency that artists without a buffer cannot always accumulate [@thornton1995], and a scene's purity norm filters members by who can afford obscurity, as a prestige field's norm filters by who can afford to refuse a deal.
 
 ### 4.3 Loss of scene value
 
@@ -79,43 +79,3 @@ A field that makes non-payment a condition of belonging runs a means test withou
 The simulation is in `simulation/` (`analyses.py`, `figures.py`, `run_all.py`) and runs with `uv run python run_all.py`, seeded with 71540; it writes every modelled number to `simulation/output/results.json` and the figures to `simulation/output/figures/`. Results are reported both for the seeded realization of the gatekeeping lottery and as expectations over it. The run checks that the expected class ratio rises monotonically with the purity norm, that survivors are purer than entrants at every norm, and that the income floor is the best of the three policies on both the class gap and retained scene value.
 
 ## References
-
-Abbing, H. (2002). *Why Are Artists Poor? The Exceptional Economy of the Arts*. Amsterdam University Press.
-
-Banks, M. (2010). Autonomy guaranteed? Cultural work and the art-commerce relation. *Journal for Cultural Research*, 14(3), 251–269.
-
-Bourdieu, P. (1983). The field of cultural production, or: the economic world reversed. *Poetics*, 12(4–5), 311–356.
-
-Brook, O., Miles, A., O'Brien, D., and Taylor, M. (2023). Social mobility and openness in creative occupations since the 1970s. *Sociology*, 57(4), 789–810.
-
-Brook, O., O'Brien, D., and Taylor, M. (2018). *Panic! Social Class, Taste and Inequalities in the Creative Industries*. Create London and Arts Emergency.
-
-Brook, O., O'Brien, D., and Taylor, M. (2020). *Culture Is Bad for You: Inequality in the Cultural Industries*. Manchester University Press.
-
-Design and Artists Copyright Society. (2024). *Artists' Earnings Report*. DACS.
-
-Duffy, B. E. (2017). *(Not) Getting Paid to Do What You Love: Gender, Social Media, and Aspirational Work*. Yale University Press.
-
-Friedman, S., and Laurison, D. (2019). *The Class Ceiling: Why It Pays to Be Privileged*. Policy Press.
-
-Hebdige, D. (1979). *Subculture: The Meaning of Style*. Methuen.
-
-Hesmondhalgh, D., and Baker, S. (2011). *Creative Labour: Media Work in Three Cultural Industries*. Routledge.
-
-McRobbie, A. (2016). *Be Creative: Making a Living in the New Culture Industries*. Polity Press.
-
-Menger, P.-M. (2006). Artistic labor markets: contingent work, excess supply and occupational risk management. In V. A. Ginsburgh and D. Throsby (Eds.), *Handbook of the Economics of Art and Culture* (Vol. 1, pp. 765–811). Elsevier.
-
-Musicians' Union and Help Musicians. (2023). *The UK Musicians' Census*. Musicians' Union and Help Musicians.
-
-Neff, G. (2012). *Venture Labor: Work and the Burden of Risk in Innovative Industries*. MIT Press.
-
-Nieborg, D. B., and Poell, T. (2018). The platformization of cultural production: theorizing the contingent cultural commodity. *New Media & Society*, 20(11), 4275–4292.
-
-Sutton Trust. (2025). *Unpaid and Underpaid Internships*. The Sutton Trust.
-
-Terranova, T. (2000). Free labor: producing culture for the digital economy. *Social Text*, 18(2), 33–58.
-
-Thornton, S. (1995). *Club Cultures: Music, Media and Subcultural Capital*. Polity Press.
-
-Veblen, T. (1899). *The Theory of the Leisure Class: An Economic Study of Institutions*. Macmillan.

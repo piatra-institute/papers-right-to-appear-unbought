@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "purity-filter",
+  "started": "2026-09-23T03:47:27.815279+00:00",
+  "finished": "2026-09-23T03:47:28.424407+00:00",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "run_all.py"
+  ],
+  "cwd": "simulation",
+  "runtime": {
+    "scope": "recorder",
+    "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "platform": "macOS-15.1-arm64-arm-64bit"
+  },
+  "execution_result": null,
+  "execution": {
+    "status": "PASS",
+    "exit_code": 0,
+    "detail": "command completed"
+  },
+  "input_scope": "execution-v1",
+  "additional_inputs": [],
+  "inputs": {
+    "simulation/analyses.py": "3c4829dea2f6bc4440dddcce094ba6ea522e6b81f4f011fddffb726131eb8cbd",
+    "simulation/figures.py": "06ddcafdff938cf5b6147f21e5d9adff7b44470049c1fbd40e1e0ea1de55364f",
+    "simulation/pyproject.toml": "8b0beed70e4b55f230b3945dba219a569a4ac7e70cf59b0e73612470b36ff46f",
+    "simulation/run_all.py": "574b242d842d78905512c58958e5b3c81fc88da3902f1fb1b5838175e0d941d4",
+    "simulation/uv.lock": "de54da7a56d191f09c09406bd0b29e311800ab1b71018ff49fb07db8c15f0853"
+  },
+  "artifacts": {
+    "simulation/output/results.json": "92f78b693b3094aba148832496ec5941f3360e3eb5e4470ad056b1211cbe7397"
+  }
+}

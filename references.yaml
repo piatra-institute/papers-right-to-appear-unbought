@@ -1,0 +1,271 @@
+# CSL references with stable IDs; cite with Pandoc [@id] syntax.
+# Migrated from the legacy inline bibliography. Entries with a DOI were resolved through doi.org
+# content negotiation (CSL-JSON) and checked for year and title; others were matched in Crossref
+# or entered by hand. Provenance per entry is in sources.md.
+references:
+- id: abbing2002
+  type: book
+  title: Why Are Artists Poor? The Exceptional Economy of the Arts
+  author:
+  - family: Abbing
+    given: Hans
+  publisher: Amsterdam University Press
+  publisher-place: Amsterdam
+  issued:
+    date-parts:
+    - - 2002
+- id: banks2010
+  type: article-journal
+  title: Autonomy Guaranteed? Cultural Work and the "Art-Commerce Relation"
+  author:
+  - given: Mark
+    family: Banks
+  container-title: Journal for Cultural Research
+  volume: '14'
+  issue: '3'
+  page: 251-269
+  DOI: 10.1080/14797581003791487
+  issued:
+    date-parts:
+    - - 2010
+- id: bourdieu1983
+  type: article-journal
+  title: 'The Field of Cultural Production, or: The Economic World Reversed'
+  author:
+  - given: Pierre
+    family: Bourdieu
+  container-title: Poetics
+  volume: '12'
+  issue: 4-5
+  page: 311-356
+  DOI: 10.1016/0304-422x(83)90012-8
+  issued:
+    date-parts:
+    - - 1983
+- id: brook2023
+  type: article-journal
+  title: Social Mobility and 'Openness' in Creative Occupations since the 1970s
+  author:
+  - given: Orian
+    family: Brook
+  - given: Andrew
+    family: Miles
+  - given: Dave
+    family: O’Brien
+  - given: Mark
+    family: Taylor
+  container-title: Sociology
+  volume: '57'
+  issue: '4'
+  page: 789-810
+  DOI: 10.1177/00380385221129953
+  issued:
+    date-parts:
+    - - 2023
+- id: brook2018
+  type: report
+  title: Panic! Social Class, Taste and Inequalities in the Creative Industries
+  author:
+  - family: Brook
+    given: Orian
+  - family: O'Brien
+    given: Dave
+  - family: Taylor
+    given: Mark
+  publisher: Create London and Arts Emergency
+  publisher-place: London
+  issued:
+    date-parts:
+    - - 2018
+- id: brook2020
+  type: book
+  title: 'Culture Is Bad for You: Inequality in the Cultural and Creative Industries'
+  author:
+  - family: Brook
+    given: Orian
+  - family: O'Brien
+    given: Dave
+  - family: Taylor
+    given: Mark
+  publisher: Manchester University Press
+  publisher-place: Manchester
+  issued:
+    date-parts:
+    - - 2020
+- id: dacs2024
+  type: report
+  title: Artists' Earnings Report
+  author:
+  - literal: Design and Artists Copyright Society
+  publisher: DACS
+  publisher-place: London
+  issued:
+    date-parts:
+    - - 2024
+- id: duffy2017
+  type: book
+  title: '(Not) Getting Paid to Do What You Love: Gender, Social Media, and Aspirational Work'
+  author:
+  - given: Brooke Erin
+    family: Duffy
+  publisher: Yale University Press
+  DOI: 10.12987/yale/9780300218176.001.0001
+  issued:
+    date-parts:
+    - - 2017
+  publisher-place: New Haven, CT
+- id: friedman2019
+  type: book
+  title: 'The Class Ceiling: Why It Pays to Be Privileged'
+  author:
+  - given: Sam
+    family: Friedman
+  - given: Daniel
+    family: Laurison
+  publisher: Policy Press
+  DOI: 10.46692/9781447336075
+  issued:
+    date-parts:
+    - - 2019
+  publisher-place: Bristol
+- id: hebdige1979
+  type: book
+  title: 'Subculture: The Meaning of Style'
+  author:
+  - family: Hebdige
+    given: Dick
+  publisher: Methuen
+  publisher-place: London
+  issued:
+    date-parts:
+    - - 1979
+- id: hesmondhalgh2011
+  type: book
+  title: 'Creative Labour: Media Work in Three Cultural Industries'
+  author:
+  - family: Hesmondhalgh
+    given: David
+  - family: Baker
+    given: Sarah
+  publisher: Routledge
+  publisher-place: London
+  issued:
+    date-parts:
+    - - 2011
+- id: mcrobbie2016
+  type: book
+  title: 'Be Creative: Making a Living in the New Culture Industries'
+  author:
+  - family: McRobbie
+    given: Angela
+  publisher: Polity Press
+  publisher-place: Cambridge
+  issued:
+    date-parts:
+    - - 2016
+- id: menger2006
+  type: chapter
+  title: 'Artistic Labor Markets: Contingent Work, Excess Supply and Occupational Risk Management'
+  author:
+  - given: Pierre-Michel
+    family: Menger
+  container-title: Handbook of the Economics of Art and Culture
+  page: 765-811
+  publisher: Elsevier
+  DOI: 10.1016/s1574-0676(06)01022-2
+  issued:
+    date-parts:
+    - - 2006
+  editor:
+  - family: Ginsburgh
+    given: Victor A.
+  - family: Throsby
+    given: David
+  volume: '1'
+  publisher-place: Amsterdam
+- id: musiciansunion2023
+  type: report
+  title: The UK Musicians' Census
+  author:
+  - literal: Musicians' Union and Help Musicians
+  publisher: Musicians' Union and Help Musicians
+  publisher-place: London
+  URL: https://www.musicianscensus.co.uk/
+  issued:
+    date-parts:
+    - - 2023
+- id: neff2012
+  type: book
+  title: 'Venture Labor: Work and the Burden of Risk in Innovative Industries'
+  author:
+  - family: Neff
+    given: Gina
+  publisher: MIT Press
+  publisher-place: Cambridge, MA
+  DOI: 10.7551/mitpress/9780262017480.001.0001
+  issued:
+    date-parts:
+    - - 2012
+- id: nieborg2018
+  type: article-journal
+  title: 'The platformization of cultural production: Theorizing the contingent cultural commodity'
+  author:
+  - given: David B
+    family: Nieborg
+  - given: Thomas
+    family: Poell
+  container-title: New Media & Society
+  volume: '20'
+  issue: '11'
+  page: 4275-4292
+  DOI: 10.1177/1461444818769694
+  issued:
+    date-parts:
+    - - 2018
+- id: suttontrust2025
+  type: report
+  title: Unpaid and Underpaid Internships
+  author:
+  - literal: Sutton Trust
+  publisher: The Sutton Trust
+  publisher-place: London
+  URL: https://www.suttontrust.com/our-research/unpaid-and-underpaid-internships/
+  issued:
+    date-parts:
+    - - 2025
+- id: terranova2000
+  type: article-journal
+  title: 'Free Labor: Producing Culture for the Digital Economy'
+  author:
+  - given: Tiziana
+    family: Terranova
+  container-title: Social Text
+  volume: '18'
+  issue: '2'
+  page: 33-58
+  DOI: 10.1215/01642472-18-2_63-33
+  issued:
+    date-parts:
+    - - 2000
+- id: thornton1995
+  type: book
+  title: 'Club Cultures: Music, Media and Subcultural Capital'
+  author:
+  - family: Thornton
+    given: Sarah
+  publisher: Polity Press
+  publisher-place: Cambridge
+  issued:
+    date-parts:
+    - - 1995
+- id: veblen1899
+  type: book
+  title: 'The Theory of the Leisure Class: An Economic Study of Institutions'
+  author:
+  - family: Veblen
+    given: Thorstein
+  publisher: Macmillan
+  publisher-place: New York
+  issued:
+    date-parts:
+    - - 1899

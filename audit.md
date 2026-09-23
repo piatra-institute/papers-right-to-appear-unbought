@@ -2,6 +2,16 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-09-23 — structured-evidence migration
+
+Structured-evidence migration (references and claims).
+- references.yaml: 20 CSL entries. 9 resolved through Crossref and doi.org and checked for year, title and authors (banks2010, bourdieu1983, brook2023, duffy2017, friedman2019, menger2006, neff2012, nieborg2018, terranova2000); 11 entered by hand (abbing2002, brook2018, brook2020, hebdige1979, hesmondhalgh2011, mcrobbie2016, thornton1995, veblen1899 and the reports dacs2024, musiciansunion2023, suttontrust2025). Ids renamed: design2024 -> dacs2024, musicians2023 -> musiciansunion2023, sutton2025 -> suttontrust2025. Crossref had matched mcrobbie2016 to a review; replaced by the book.
+- Corrections: brook2020 subtitle "Inequality in the Cultural Industries" -> "Inequality in the Cultural and Creative Industries"; no prose change.
+- claims.yaml: 59 claims (44 computation, 7 interpretation, 4 assumption, 2 source, 1 definition, 1 normative). Every model number in the abstract and Sections 4-5 is bound to simulation/output/results.json (expected values; the seeded ratio 4.99 separately). Source claims: Banks (2010) checked against the Crossref abstract; Sutton Trust (2025) against the report page.
+- Not verified, left unbound: Musicians' Census figures (about GBP 20,700 average, a large minority below GBP 14,000; the census site no longer serves the report page); DACS lower medians; the roughly fourfold class gap in creative-career entry attributed to Brook et al. (2023) (the abstract reports stable relative mobility but not the ratio); book-based claims (Bourdieu, Abbing, Veblen, Friedman and Laurison, Brook et al. 2018 and 2020, Menger, Duffy, Neff, Terranova, Nieborg and Poell, Thornton, Hebdige, McRobbie).
+- Run: purity-filter (uv run python run_all.py, seed 71540), reproduced results.json byte-identically; receipt verification/purity-filter.json.
+- metadata claims_target: claim-ledger.
+
 ## 2026-09-23 — prose revision
 
 Prose rewritten against the house standards. Headings: 1. Introduction; 2. Background; 3. Model; 4. Results (4.1 Class gradient and survivorship purity; 4.2 The purity norm as a class filter; 4.3 Loss of scene value; 4.4 Policy comparison); 5. Limitations; 6. Conclusion; Reproducibility (new). Tics: "rather than" 5 -> 0, "not X but Y" 5 -> 0, "this paper" 3 -> 0, "exactly/precisely" 4 -> 0, "merely/simply" 4 -> 0. The "set uploaded to 129 views" anecdote from the origin material removed.

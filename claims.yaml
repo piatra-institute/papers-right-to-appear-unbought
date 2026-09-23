@@ -1,0 +1,676 @@
+schema: 1
+coverage: reviewed
+reviewed_manuscript_sha256: 5ca2c3cd592d9209aeb6a814748c0c546e18c89a6cfd90c19830c131702f3781
+claims:
+- id: abs-n
+  kind: computation
+  passage: In an agent-based model of 4,000 artists, parental wealth supplies a financial buffer and a
+    recurring hidden subsidy, while talent and the propensity to produce scene value are drawn independently
+    of wealth.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /params/n
+    reported: 4,000
+    units: artists
+    conditions: model size
+    decimals: 0
+- id: abs-surv-top
+  kind: computation
+  passage: Over ten years, expected survival is 0.61 for artists from the top wealth third and 0.14 for
+    the bottom third, a ratio of 4.4, produced by the economic filter alone.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/survival_privileged_expected
+    reported: '0.61'
+    units: probability
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: abs-surv-bottom
+  kind: computation
+  passage: Over ten years, expected survival is 0.61 for artists from the top wealth third and 0.14 for
+    the bottom third, a ratio of 4.4, produced by the economic filter alone.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/survival_working_expected
+    reported: '0.14'
+    units: probability
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: abs-ratio
+  kind: computation
+  passage: Over ten years, expected survival is 0.61 for artists from the top wealth third and 0.14 for
+    the bottom third, a ratio of 4.4, produced by the economic filter alone.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/class_gradient_expected
+    reported: '4.4'
+    units: ratio
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 1
+- id: abs-purity-entrants
+  kind: computation
+  passage: Mean purity rises from 0.42 among entrants to 0.49 among survivors, so observed purity is partly
+    a survivorship artifact; purity correlates with wealth at 0.58 and with talent at $-0.03$.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/purity_entrants
+    reported: '0.42'
+    units: purity (0-1)
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: abs-purity-survivors
+  kind: computation
+  passage: Mean purity rises from 0.42 among entrants to 0.49 among survivors, so observed purity is partly
+    a survivorship artifact; purity correlates with wealth at 0.58 and with talent at $-0.03$.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/purity_survivors_expected
+    reported: '0.49'
+    units: purity (0-1)
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: abs-corr-wealth
+  kind: computation
+  passage: Mean purity rises from 0.42 among entrants to 0.49 among survivors, so observed purity is partly
+    a survivorship artifact; purity correlates with wealth at 0.58 and with talent at $-0.03$.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_purity_wealth
+    reported: '0.58'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: abs-corr-talent
+  kind: computation
+  passage: Mean purity rises from 0.42 among entrants to 0.49 among survivors, so observed purity is partly
+    a survivorship artifact; purity correlates with wealth at 0.58 and with talent at $-0.03$.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_purity_talent
+    reported: '-0.03'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: abs-grad-0
+  kind: computation
+  passage: Raising the field's purity norm from zero to its maximum increases the class survival ratio
+    from 2.1 to 6.9.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /purity_as_filter/gradient_at_zero_norm_expected
+    reported: '2.1'
+    units: ratio
+    conditions: purity norm 0
+    decimals: 1
+- id: abs-grad-1
+  kind: computation
+  passage: Raising the field's purity norm from zero to its maximum increases the class survival ratio
+    from 2.1 to 6.9.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /purity_as_filter/gradient_at_full_norm_expected
+    reported: '6.9'
+    units: ratio
+    conditions: purity norm 1
+    decimals: 1
+- id: abs-scene-lost
+  kind: computation
+  passage: The field loses 69 percent of its scene and archival value to dropout, and platform attention
+    correlates with cultural value at only 0.30.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/scene_value_lost_fraction_expected
+    reported: '69'
+    units: percent
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 0
+    scale: 100
+- id: abs-attention
+  kind: computation
+  passage: The field loses 69 percent of its scene and archival value to dropout, and platform attention
+    correlates with cultural value at only 0.30.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_attention_cultural_value
+    reported: '0.30'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: abs-gap-base
+  kind: computation
+  passage: A recurring public income floor narrows the class survival gap from 0.48 to 0.33 and raises
+    retained scene value from 0.31 to 0.50, more than a minimum fee or a one-off 18-month buffer grant.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/baseline/class_survival_gap_expected
+    reported: '0.48'
+    units: survival difference
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: abs-gap-floor
+  kind: computation
+  passage: A recurring public income floor narrows the class survival gap from 0.48 to 0.33 and raises
+    retained scene value from 0.31 to 0.50, more than a minimum fee or a one-off 18-month buffer grant.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/public_funding/class_survival_gap_expected
+    reported: '0.33'
+    units: survival difference
+    conditions: income floor of half the monthly survival cost, all artists
+    decimals: 2
+- id: abs-scene-base
+  kind: computation
+  passage: A recurring public income floor narrows the class survival gap from 0.48 to 0.33 and raises
+    retained scene value from 0.31 to 0.50, more than a minimum fee or a one-off 18-month buffer grant.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/baseline/scene_value_kept_expected
+    reported: '0.31'
+    units: share of scene value
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: abs-scene-floor
+  kind: computation
+  passage: A recurring public income floor narrows the class survival gap from 0.48 to 0.33 and raises
+    retained scene value from 0.31 to 0.50, more than a minimum fee or a one-off 18-month buffer grant.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/public_funding/scene_value_kept_expected
+    reported: '0.50'
+    units: share of scene value
+    conditions: income floor of half the monthly survival cost, all artists
+    decimals: 2
+- id: surv-top
+  kind: computation
+  passage: Artists from the top wealth third survive the decade with expected probability 0.61 and those
+    from the bottom third with 0.14, a ratio of 4.4.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/survival_privileged_expected
+    reported: '0.61'
+    units: probability
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: surv-bottom
+  kind: computation
+  passage: Artists from the top wealth third survive the decade with expected probability 0.61 and those
+    from the bottom third with 0.14, a ratio of 4.4.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/survival_working_expected
+    reported: '0.14'
+    units: probability
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: ratio
+  kind: computation
+  passage: Artists from the top wealth third survive the decade with expected probability 0.61 and those
+    from the bottom third with 0.14, a ratio of 4.4.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/class_gradient_expected
+    reported: '4.4'
+    units: ratio
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 1
+- id: purity-entrants
+  kind: computation
+  passage: The field's mean purity posture rises from 0.42 among all entrants to 0.49 among expected survivors.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/purity_entrants
+    reported: '0.42'
+    units: purity (0-1)
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: purity-survivors
+  kind: computation
+  passage: The field's mean purity posture rises from 0.42 among all entrants to 0.49 among expected survivors.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/purity_survivors_expected
+    reported: '0.49'
+    units: purity (0-1)
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: corr-wealth
+  kind: computation
+  passage: Purity correlates with wealth at 0.58, the strength built into the choice rule by making the
+    posture cheaper for the buffered, and with talent at $-0.03$, the link the field's own account implies
+    and the model does not contain (Figure 1).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_purity_wealth
+    reported: '0.58'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: corr-talent
+  kind: computation
+  passage: Purity correlates with wealth at 0.58, the strength built into the choice rule by making the
+    posture cheaper for the buffered, and with talent at $-0.03$, the link the field's own account implies
+    and the model does not contain (Figure 1).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_purity_talent
+    reported: '-0.03'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: luxury-index
+  kind: computation
+  passage: The mean purity of high-buffer artists exceeds that of low-buffer artists by 0.34 on the unit
+    scale, a measure of how much visible devotion reflects affordability.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/luxury_purity_index
+    reported: '0.34'
+    units: purity difference
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: grad-0
+  kind: computation
+  passage: Sweeping the purity norm from zero to one, the expected class survival ratio rises monotonically
+    from 2.1 to 6.9, a factor of 3.3 (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /purity_as_filter/gradient_at_zero_norm_expected
+    reported: '2.1'
+    units: ratio
+    conditions: purity norm 0
+    decimals: 1
+- id: grad-1
+  kind: computation
+  passage: Sweeping the purity norm from zero to one, the expected class survival ratio rises monotonically
+    from 2.1 to 6.9, a factor of 3.3 (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /purity_as_filter/gradient_at_full_norm_expected
+    reported: '6.9'
+    units: ratio
+    conditions: purity norm 1
+    decimals: 1
+- id: grad-amp
+  kind: computation
+  passage: Sweeping the purity norm from zero to one, the expected class survival ratio rises monotonically
+    from 2.1 to 6.9, a factor of 3.3 (Figure 2).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /purity_as_filter/gradient_amplification_expected
+    reported: '3.3'
+    units: factor
+    conditions: purity norm 0 to 1
+    decimals: 1
+- id: scene-lost
+  kind: computation
+  passage: Over the decade the field loses 69 percent of its total scene and archival value to dropout.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/scene_value_lost_fraction_expected
+    reported: '69'
+    units: percent
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 0
+    scale: 100
+- id: attention
+  kind: computation
+  passage: 'The artists who hold that value are often not visible: platform attention correlates with
+    cultural value at only 0.30, and the stewards with high cultural value and low attention, 7 percent
+    of the population, leave at a rate of 0.79.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/corr_attention_cultural_value
+    reported: '0.30'
+    units: correlation
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 2
+- id: stewards-share
+  kind: computation
+  passage: 'The artists who hold that value are often not visible: platform attention correlates with
+    cultural value at only 0.30, and the stewards with high cultural value and low attention, 7 percent
+    of the population, leave at a rate of 0.79.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/frac_scene_central_but_invisible
+    reported: '7'
+    units: percent of artists
+    conditions: 'baseline field at entry: 4,000 artists, seed 71540'
+    decimals: 0
+    scale: 100
+- id: stewards-dropout
+  kind: computation
+  passage: 'The artists who hold that value are often not visible: platform attention correlates with
+    cultural value at only 0.30, and the stewards with high cultural value and low attention, 7 percent
+    of the population, leave at a rate of 0.79.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/invisible_steward_dropout_rate_expected
+    reported: '0.79'
+    units: dropout rate
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: floor-bottom-base
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/baseline/working_survival_expected
+    reported: '0.14'
+    units: probability
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: floor-bottom
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/public_funding/working_survival_expected
+    reported: '0.35'
+    units: probability
+    conditions: income floor of half the monthly survival cost, all artists
+    decimals: 2
+- id: floor-gap-base
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/baseline/class_survival_gap_expected
+    reported: '0.48'
+    units: survival difference
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: floor-gap
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/public_funding/class_survival_gap_expected
+    reported: '0.33'
+    units: survival difference
+    conditions: income floor of half the monthly survival cost, all artists
+    decimals: 2
+- id: floor-scene-base
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/baseline/scene_value_kept_expected
+    reported: '0.31'
+    units: share of scene value
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: floor-scene
+  kind: computation
+  passage: A recurring public income floor of half the monthly survival cost, offered to all artists regardless
+    of purity, raises expected survival of the bottom wealth third from 0.14 to 0.35, narrows the class
+    survival gap from 0.48 to 0.33 and raises the share of scene value retained from 0.31 to 0.50 (Figure
+    3).
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/public_funding/scene_value_kept_expected
+    reported: '0.50'
+    units: share of scene value
+    conditions: income floor of half the monthly survival cost, all artists
+    decimals: 2
+- id: fee-gap
+  kind: computation
+  passage: A minimum fee for paid work narrows the gap by a similar amount, to 0.34, but retains less
+    scene value, 0.43, because it helps artists by rewarding the commercial work the fee applies to, which
+    scene maintenance is not.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/minimum_fee/class_survival_gap_expected
+    reported: '0.34'
+    units: survival difference
+    conditions: minimum fee policy
+    decimals: 2
+- id: fee-scene
+  kind: computation
+  passage: A minimum fee for paid work narrows the gap by a similar amount, to 0.34, but retains less
+    scene value, 0.43, because it helps artists by rewarding the commercial work the fee applies to, which
+    scene maintenance is not.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/minimum_fee/scene_value_kept_expected
+    reported: '0.43'
+    units: share of scene value
+    conditions: minimum fee policy
+    decimals: 2
+- id: grant-gap
+  kind: computation
+  passage: A one-off buffer grant of 18 months for low-wealth artists narrows the gap only to 0.42.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /policy/outcomes/housing_support/class_survival_gap_expected
+    reported: '0.42'
+    units: survival difference
+    conditions: one-off 18-month buffer grant (key housing_support in results.json)
+    decimals: 2
+- id: seeded-ratio
+  kind: computation
+  passage: The baseline class survival ratio is sensitive to the gatekeeping lottery in a single draw
+    (4.99 in the seeded realization against an expectation of 4.44), which is why expected values are
+    reported.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/class_gradient_priv_over_work
+    reported: '4.99'
+    units: ratio
+    conditions: baseline field, single seeded draw of the gatekeeping lottery (seed 71540)
+    decimals: 2
+- id: expected-ratio
+  kind: computation
+  passage: The baseline class survival ratio is sensitive to the gatekeeping lottery in a single draw
+    (4.99 in the seeded realization against an expectation of 4.44), which is why expected values are
+    reported.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/class_gradient_expected
+    reported: '4.44'
+    units: ratio
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 2
+- id: lim-ratio
+  kind: computation
+  passage: The magnitudes are illustrative, anchored to public figures and not estimated for any named
+    scene; the ratio of 4.4 and the loss of 69 percent are properties of a stipulated field.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/class_gradient_expected
+    reported: '4.4'
+    units: ratio
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 1
+- id: lim-loss
+  kind: computation
+  passage: The magnitudes are illustrative, anchored to public figures and not estimated for any named
+    scene; the ratio of 4.4 and the loss of 69 percent are properties of a stipulated field.
+  evidence:
+    file: simulation/output/results.json
+    run_id: purity-filter
+    pointer: /baseline/scene_value_lost_fraction_expected
+    reported: '69'
+    units: percent
+    conditions: 'baseline field: 4,000 artists, 120 months, purity norm 0.7, seed 71540; expectation over
+      the gatekeeping lottery'
+    decimals: 0
+    scale: 100
+- id: banks-autonomy
+  kind: source
+  passage: 'Research on creative labour has described the surrounding institutions: artistic labour markets
+    that transfer risk to individuals [@menger2006], autonomy granted and then captured by firms [@banks2010;
+    @hesmondhalgh2011], aspirational and venture labour that converts hope into unpaid value [@duffy2017;
+    @neff2012], free labour harvested by digital platforms [@terranova2000], the datafied curation imposed
+    by platformization [@nieborg2018], and the subcultural capital through which underground scenes enforce
+    their own exclusions [@thornton1995; @hebdige1979; @mcrobbie2016].'
+  evidence:
+    citation_id: banks2010
+    locator: Abstract
+    verified: true
+    verification_note: 'DOI 10.1080/14797581003791487; Crossref abstract: autonomy in cultural work is
+      provided by cultural and creative firms because its survival is a prerequisite for the production
+      of value, which is the sense of autonomy granted and then captured by firms.'
+- id: sutton-internships
+  kind: source
+  passage: 'The hidden subsidies that make low-paid careers survivable are common: unpaid work is nearly
+    universal in cultural labour and is experienced as exploitation by those who cannot afford it and
+    as investment by those who can [@brook2018], and unpaid internships, disproportionately taken by those
+    with parental support, control access to nominally open fields [@suttontrust2025].'
+  evidence:
+    citation_id: suttontrust2025
+    locator: Report landing page
+    verified: true
+    verification_note: 'Sutton Trust report page (23 January 2025, Holt-White and Cullinane) checked:
+      many internships are unpaid or below minimum wage and act as a major barrier to social mobility
+      and fair access to competitive professions.'
+- id: five-situations
+  kind: definition
+  passage: The statement is underidentified.
+  rationale: 'States the identification problem: the observation of low income and stated indifference
+    is compatible with five situations listed in the next sentence.'
+- id: hypothesis
+  kind: interpretation
+  passage: The hypothesis is that in fields where needing money is treated as vulgar, the filter selects
+    heavily on wealth while appearing to select on devotion.
+  rationale: States the paper's hypothesis, which the model is built to test alongside the stated counter-hypothesis.
+- id: wealth-independent-traits
+  kind: assumption
+  passage: Talent, the propensity to produce scene value through curation, archiving and organizing, and
+    commercial skill are all drawn independently of parental wealth, so no result can arise from an assumption
+    that wealthier artists are more gifted, more devoted or more entrepreneurial.
+  rationale: Design assumption that rules out merit differences by class; every class gradient in the
+    results arises from the economic filter.
+- id: stock-vs-flow
+  kind: assumption
+  passage: A buffer is a stock that depletes, whereas a subsidy is a flow that does not, and only a flow
+    allows a purity posture to be sustained indefinitely.
+  rationale: Structural assumption that drives both the survival gradient and the policy ranking.
+- id: expected-values
+  kind: assumption
+  passage: Survival probabilities below are expectations over the gatekeeping lottery, computed per artist
+    as the product of economic survival and the probability of escaping exclusion; a single random draw
+    of the lottery gives the same qualitative results with sampling noise.
+  rationale: Reported survival figures are expectations, not single draws; the seeded draw is reported
+    separately in Section 5.
+- id: gradient-sign-built-in
+  kind: interpretation
+  passage: The sign of the gap is built into the model, since wealth supplies the buffer and subsidy that
+    outlast a standing shortfall.
+  rationale: Separates what the model assumes (the sign) from what it computes (the magnitude).
+- id: fourfold-comparison
+  kind: interpretation
+  passage: The gradient is the effect of an economic filter with no class difference in merit anywhere
+    in the model, and its size is close to the roughly fourfold British gap in creative-career entry,
+    to which the model was not fitted.
+  rationale: Comparison of the model ratio with an external figure the model was not fitted to; the external
+    figure is attributed to Brook et al. (2023) and was not verified from the abstract.
+- id: survivorship-artifact
+  kind: interpretation
+  passage: Observed purity at the population level is therefore partly a survivorship artifact.
+  rationale: Interpretation of the bound entrant and survivor purity means.
+- id: norm-as-means-test
+  kind: interpretation
+  passage: A norm experienced as an aesthetic commitment, a refusal to let the market corrupt the work,
+    operates as a means test that admits those who can bear the cost of appearing not to need payment.
+  rationale: Interpretive conclusion from the monotone rise of the class ratio with the purity norm (results.json
+    /purity_as_filter/gradient_expected_monotone_in_norm).
+- id: prediction-cross-field
+  kind: interpretation
+  passage: The model therefore predicts stronger class exclusion in fields with stronger purity norms,
+    a prediction that cross-field empirical work can test and that comparative class-ceiling research
+    already suggests [@friedman2019].
+  rationale: Testable prediction derived from the norm sweep.
+- id: no-sincerity-claim
+  kind: interpretation
+  passage: The model does not show that any wealthy artist is insincere.
+  rationale: 'Scope limit: sincerity is not represented in the model.'
+- id: illustrative-magnitudes
+  kind: assumption
+  passage: The magnitudes are illustrative, anchored to public figures and not estimated for any named
+    scene; the ratio of 4.4 and the loss of 69 percent are properties of a stipulated field.
+  rationale: All model magnitudes are properties of stipulated parameters.
+- id: recurring-support-policy
+  kind: normative
+  passage: 'The effective intervention supplies, publicly, the recurring support that inherited wealth
+    supplies privately: it pays the standing cost of appearing not to need payment.'
+  rationale: Policy conclusion drawn from the model's comparison of the three interventions.
+runs:
+- id: purity-filter
+  required: true
+  record: verification/purity-filter.json

@@ -1,10 +1,10 @@
 {
-  "manuscript_sha256": "3981d3e336ec45dfe3ccea76157f5b95521849f4eed0b1ee25d934064517a483",
+  "manuscript_sha256": "5ca2c3cd592d9209aeb6a814748c0c546e18c89a6cfd90c19830c131702f3781",
   "full_read": true,
   "argument_review": true,
   "structure_review": true,
   "voice_review": true,
   "source_review": true,
   "final_read": true,
-  "notes": "Prose revision: descriptive headings (Background, Model, Results subsections, Limitations, Conclusion, Reproducibility); self-reference, reflexive contrasts, a seed anecdote and aphoristic closers removed; abstract cut from ~430 to 256 words; headline survival figures restated as expectations over the gatekeeping lottery, which changed several numbers."
+  "notes": "Structured-evidence migration: inline bibliography converted to references.yaml (CSL) with Pandoc [@id] citations; claims.yaml ledger and execution receipt added; prose unchanged."
 }
